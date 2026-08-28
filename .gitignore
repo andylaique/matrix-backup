@@ -9,3 +9,22 @@ __pycache__/
 .DS_Store
 .env*
 .vercel
+*.pem
+matrix-env/
+__pycache__/
+.env
+
+**/__pycache__/
+*.pyc
+__pycache__
+__pycache__/
+.vscode/
+.venv/
+__pycache__
+env1/
+*pem/
+*.pem
+
+# Alembic
+alembic/__pycache__/
+alembic/versions/__pycache__/
